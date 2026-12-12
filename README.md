@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-This is a practice QA automation project for testing an account profile update form.
+This is an independent QA automation practice project for testing an account profile update application.
+
+The project demonstrates UI automation, API testing, input validation, test reporting, and version control using Git and GitHub.
 
 The application allows users to view and update their full name, email address, and phone number.
 
@@ -12,19 +14,40 @@ The application allows users to view and update their full name, email address, 
 - Playwright
 - Node.js
 - HTML and CSS
+- REST API concepts
 - Git and GitHub
 
-## Automated Testing
+## Project Structure
 
-The project uses Playwright to automate browser-based tests, including:
+- `index.html` — profile update UI
+- `server.js` — local web server for the UI
+- `api-server.js` — simple profile API server
+- `tests/account-profile.spec.ts` — UI automation tests
+- `tests/profile-api.spec.ts` — API automation tests
+- `tests/example.spec.ts` — Playwright example tests
+- `playwright.config.ts` — Playwright configuration
+
+## UI Automation
+
+The UI tests cover:
 
 - Verifying that the profile form is displayed.
-- Checking successful profile form submission.
-- Validating email input.
-- Checking required fields.
-- Generating an HTML test report.
+- Updating profile details successfully.
+- Checking invalid email validation.
+- Checking required full name validation.
 
-## Running the Tests
+## API Automation
+
+The API tests cover:
+
+- Retrieving the profile using `GET /api/profile`.
+- Updating profile data using `PUT /api/profile`.
+- Rejecting invalid email addresses.
+- Rejecting empty full names.
+
+The API uses in-memory data for practice purposes. Profile changes are not stored permanently and reset when the API server restarts.
+
+## Running the Project
 
 Install dependencies:
 
@@ -32,22 +55,28 @@ Install dependencies:
 npm install
 ```
 
-Run the Playwright tests:
+Start the UI server in one terminal:
 
 ```bash
-npx playwright test
+node server.js
 ```
 
-Run the tests with a readable terminal report:
+Start the API server in a second terminal:
 
 ```bash
-npx playwright test --reporter=list
+node api-server.js
 ```
 
-Generate an HTML report:
+Run all Playwright tests in a third terminal:
 
 ```bash
-npx playwright test --reporter=html
+npx playwright test --workers=1 --reporter=list
+```
+
+Generate an HTML test report:
+
+```bash
+npx playwright test --workers=1 --reporter=html
 ```
 
 Open the HTML report:
@@ -56,20 +85,25 @@ Open the HTML report:
 npx playwright show-report
 ```
 
-## Current Test Results
+## Test Results
 
-Latest local test run: 12 passed.
+The latest full local test run completed successfully with all discovered tests passing.
+
+The project currently includes UI tests, API tests, and Playwright example tests.
 
 ## Project Scope and Limitations
 
-This is an independent practice project created for learning and portfolio development. It is not a production application.
+This is a learning and portfolio project, not a production application.
 
-The current application demonstrates client-side form validation and a success message. It does not yet persist profile changes to a database or provide a backend API.
+- The UI demonstrates client-side form validation and a success message.
+- The API validates profile data and stores it in memory.
+- No persistent database is currently connected.
+- SQL examples, manual test documentation, and CI integration are planned improvements.
 
 ## Future Improvements
 
-- Add backend API tests.
-- Add database validation examples using SQL.
+- Add SQL queries and database validation examples.
 - Document manual test cases.
-- Add bug report examples.
+- Add sample bug reports.
 - Integrate automated tests into a CI pipeline.
+- Expand API validation and error-handling coverage.
