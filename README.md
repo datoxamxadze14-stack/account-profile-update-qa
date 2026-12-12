@@ -4,7 +4,7 @@
 
 This is an independent QA automation practice project for testing an account profile update application.
 
-The project demonstrates UI automation, API testing, input validation, test reporting, and version control using Git and GitHub.
+The project demonstrates UI automation, API testing, input validation, SQL practice queries, test reporting, and version control using Git and GitHub.
 
 The application allows users to view and update their full name, email address, and phone number.
 
@@ -15,6 +15,7 @@ The application allows users to view and update their full name, email address, 
 - Node.js
 - HTML and CSS
 - REST API concepts
+- SQL
 - Git and GitHub
 
 ## Project Structure
@@ -26,6 +27,8 @@ The application allows users to view and update their full name, email address, 
 - `tests/profile-api.spec.ts` — API automation tests
 - `tests/example.spec.ts` — Playwright example tests
 - `playwright.config.ts` — Playwright configuration
+- `sql/profile-queries.sql` — illustrative SQL queries
+- `README.md` — project documentation
 
 ## UI Automation
 
@@ -46,6 +49,18 @@ The API tests cover:
 - Rejecting empty full names.
 
 The API uses in-memory data for practice purposes. Profile changes are not stored permanently and reset when the API server restarts.
+
+## SQL Practice
+
+The `sql/profile-queries.sql` file contains illustrative SQL examples for:
+
+- Retrieving a profile by ID.
+- Searching for a profile by email.
+- Identifying duplicate email addresses.
+- Finding missing profile data.
+- Updating a profile.
+
+These queries are educational examples. The project does not currently connect to a SQL database.
 
 ## Running the Project
 
@@ -87,9 +102,13 @@ npx playwright show-report
 
 ## Test Results
 
-The latest full local test run completed successfully with all discovered tests passing.
+Latest verified full test run: **30 passed, 0 failed**.
 
-The project currently includes UI tests, API tests, and Playwright example tests.
+The tests ran across three browser projects:
+
+- Chromium — 10 passed
+- Firefox — 10 passed
+- WebKit — 10 passed
 
 ## Project Scope and Limitations
 
@@ -97,12 +116,13 @@ This is a learning and portfolio project, not a production application.
 
 - The UI demonstrates client-side form validation and a success message.
 - The API validates profile data and stores it in memory.
-- No persistent database is currently connected.
-- SQL examples, manual test documentation, and CI integration are planned improvements.
+- No persistent database is connected.
+- SQL queries are examples and are not executed against a real database.
+- The project includes Playwright's example tests, which are used to demonstrate basic browser automation.
 
 ## Future Improvements
 
-- Add SQL queries and database validation examples.
+- Connect the API to a real database and add database validation.
 - Document manual test cases.
 - Add sample bug reports.
 - Integrate automated tests into a CI pipeline.
