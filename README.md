@@ -4,7 +4,7 @@
 
 This is an independent QA automation practice project for testing an account profile update application.
 
-The project demonstrates UI automation, API testing, input validation, SQL practice queries, automated test reporting, version control, and continuous integration using Git and GitHub.
+The project demonstrates UI automation, API testing, input validation, SQL practice, automated test reporting, version control, and continuous integration.
 
 The application allows users to view and update their full name, email address, and phone number.
 
@@ -23,13 +23,13 @@ The application allows users to view and update their full name, email address, 
 
 - `index.html` — profile update UI
 - `server.js` — local web server for the UI
-- `api-server.js` — simple profile API server
+- `api-server.js` — mock profile API server
 - `tests/account-profile.spec.ts` — UI automation tests
 - `tests/profile-api.spec.ts` — API automation tests
 - `tests/example.spec.ts` — Playwright example tests
 - `playwright.config.ts` — Playwright configuration
 - `sql/profile-queries.sql` — illustrative SQL queries
-- `.github/workflows/playwright.yml` — GitHub Actions CI workflow
+- `.github/workflows/playwright.yml` — GitHub Actions workflow
 - `README.md` — project documentation
 
 ## UI Automation
@@ -41,7 +41,7 @@ The UI tests cover:
 - Checking invalid email validation.
 - Checking required full name validation.
 
-The tests use Playwright to interact with the application and verify expected behavior in supported browsers.
+Playwright automates browser interactions and verifies expected application behavior.
 
 ## API Automation
 
@@ -72,14 +72,14 @@ The project uses GitHub Actions to automatically run Playwright tests when chang
 
 The workflow is defined in `.github/workflows/playwright.yml`.
 
-The CI workflow performs the following steps:
+The CI workflow:
 
 1. Checks out the repository.
 2. Sets up Node.js and installs project dependencies.
 3. Installs Playwright browsers and required system dependencies.
 4. Starts the UI and API servers.
-5. Runs Playwright tests using a single worker.
-6. Executes the tests across Chromium, Firefox, and WebKit.
+5. Runs the Playwright test suite using a single worker.
+6. Executes tests across Chromium, Firefox, and WebKit.
 7. Uploads the HTML test report as a workflow artifact.
 
 The GitHub Actions workflow has completed successfully.
@@ -94,31 +94,27 @@ npm install
 
 ### 2. Start the UI Server
 
-Open a terminal and run:
+Run this command in the first terminal:
 
 ```bash
 node server.js
 ```
 
-The UI server runs at:
-
-`http://localhost:3000`
+The UI server runs at `http://localhost:3000`.
 
 ### 3. Start the API Server
 
-Open a second terminal and run:
+Run this command in a second terminal:
 
 ```bash
 node api-server.js
 ```
 
-The API server runs at:
-
-`http://localhost:3001`
+The API server runs at `http://localhost:3001`.
 
 ### 4. Run All Playwright Tests
 
-With both servers running, open a third terminal and run:
+With both servers running, open a third terminal:
 
 ```bash
 npx playwright test --workers=1 --reporter=list
@@ -138,9 +134,7 @@ npx playwright show-report
 
 ## Test Results
 
-Latest verified full local test run:
-
-**30 passed, 0 failed.**
+Latest verified full test run: **30 passed, 0 failed**.
 
 The tests ran across three browser projects:
 
@@ -148,7 +142,7 @@ The tests ran across three browser projects:
 - Firefox — 10 passed
 - WebKit — 10 passed
 
-The GitHub Actions workflow has also completed successfully.
+The GitHub Actions workflow also completed successfully.
 
 ## Project Scope and Limitations
 
@@ -157,9 +151,9 @@ This is a learning and portfolio project, not a production application.
 - The UI demonstrates client-side form validation and a success message.
 - The API validates profile data and stores it in memory.
 - No persistent database is connected.
-- SQL queries are illustrative examples and are not executed against a real database.
+- SQL queries are examples and are not executed against a real database.
 - The project includes Playwright example tests for basic browser automation practice.
-- The API is a simple mock service and is not intended for production use.
+- The API is a mock service and is not intended for production use.
 
 ## Future Improvements
 
