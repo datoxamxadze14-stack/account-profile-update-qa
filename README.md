@@ -1,173 +1,164 @@
-# Account Profile Update — QA Automation Portfolio
+# 👋 Hi, I'm an Aspiring QA Engineer!
 
-## Project Overview
+### Manual QA | QA Automation | Software Quality
 
-This is an independent QA automation portfolio project focused on testing an account profile update application.
+Welcome to my GitHub profile!
 
-The project demonstrates practical skills in UI automation, API testing, input validation, SQL fundamentals, cross-browser testing, version control, and continuous integration using GitHub Actions.
+I am an aspiring QA Engineer passionate about technology, software quality, problem-solving, and continuous learning. I am building my career in IT and developing practical skills in both Manual Testing and QA Automation through hands-on projects, professional courses, and continuous practice.
 
-The application allows users to view and update their full name, email address, and phone number.
+Although I am at the beginning of my professional journey, I am highly motivated, adaptable, responsible, and eager to learn. I enjoy tackling challenges, investigating problems, identifying defects, and finding ways to improve software quality.
 
-## Technologies
+My goal is to join a professional team where I can apply my knowledge, learn from experienced engineers, contribute to meaningful projects, and grow into a reliable QA professional.
 
-- TypeScript
+I believe that dedication, persistence, and a willingness to learn are essential for success. I am ready to take responsibility, accept feedback, overcome challenges, and demonstrate my abilities through practical work and results.
+
+---
+
+## 🧪 Technical Skills
+
+### 🔍 Manual QA
+- Test Cases and Test Scenarios
+- Functional Testing
+- Smoke Testing
+- Regression Testing
+- Positive and Negative Testing
+- Exploratory Testing Fundamentals
+- Boundary Value Analysis
+- Bug Reporting and Defect Lifecycle
+- Severity and Priority
+- Test Execution and Result Reporting
+- Test Summary Reports
+
+### 🤖 QA Automation
 - Playwright
-- Node.js
-- HTML and CSS
+- TypeScript
+- UI Test Automation
+- Cross-Browser Testing
+- Assertions and Test Validation
+- Locators and Browser Interaction
+- Automated Regression Testing
+- Data-Driven Testing Fundamentals
+
+### 🌐 API Testing
+- Postman
 - REST API Testing
-- SQL
-- Git and GitHub
+- HTTP Methods and Status Codes
+- Request and Response Validation
+- JSON
+- API Assertions
+- Positive and Negative API Scenarios
+
+### 🗄️ SQL and Database Testing
+- SQL Fundamentals
+- SELECT, WHERE, and ORDER BY
+- Data Filtering and Sorting
+- Database Validation Concepts
+
+### 🛠️ Tools and Technologies
+- Jira
+- Zephyr
+- Git
+- GitHub
 - GitHub Actions
+- CI/CD Fundamentals
+- Visual Studio Code
+- HTML and CSS Fundamentals
 
-## Project Structure
+---
 
-- `index.html` — profile update UI
-- `server.js` — local web server for the UI
-- `api-server.js` — mock profile API server
-- `tests/account-profile.spec.ts` — UI automation tests
-- `tests/profile-api.spec.ts` — API automation tests
-- `tests/example.spec.ts` — Playwright example tests
-- `playwright.config.ts` — Playwright configuration
-- `sql/profile-queries.sql` — illustrative SQL queries
-- `.github/workflows/playwright.yml` — GitHub Actions CI workflow
-- `README.md` — project documentation
+## 🚀 Featured Projects
 
-## UI Automation
+### 🛒 1. E-commerce QA Automation
 
-The UI automation tests cover:
+A QA portfolio project demonstrating practical software testing through UI automation, API validation, manual test cases, and continuous integration.
 
-- Verifying that the profile form is displayed correctly.
-- Updating profile details successfully.
-- Validating invalid email addresses.
-- Verifying required full name validation.
+**Project Highlights**
+- Automated UI testing with Playwright
+- API testing and response validation
+- Manual test case documentation
+- Automated test execution with GitHub Actions
+- Test results and project documentation
 
-Playwright automates browser interactions and verifies expected application behavior.
+**Reported Test Results**
+- UI Tests: 21 passed, 0 failed
+- API Checks: 3 requests, 10 assertions passed
+- Manual Test Cases: 10 passed
+- GitHub Actions workflows completed successfully
 
-## API Automation
+🔗 **[View E-commerce QA Automation Project](https://github.com/datoxamxadze14-stack/ecommerce-qa-automation)**
 
-The API tests cover:
+### 👤 2. Account Profile Update QA
 
-- Retrieving profile data using `GET /api/profile`.
-- Updating profile data using `PUT /api/profile`.
-- Rejecting invalid email addresses.
-- Rejecting empty full names.
+A QA project focused on account profile update functionality, combining UI automation, API testing, cross-browser verification, SQL practice, and continuous integration.
 
-The API uses in-memory data for practice purposes. Profile changes are not stored permanently and reset when the API server restarts.
+**Project Highlights**
+- UI automation using Playwright
+- Cross-browser testing with Chromium, Firefox, and WebKit
+- API test scenarios and validation
+- SQL practice for data validation concepts
+- GitHub Actions workflows
+- Test documentation and reported results
 
-## SQL Practice
+**Reported Test Results**
+- 30 UI/API test results reported as passed
+- 0 failed
+- Cross-browser execution across Chromium, Firefox, and WebKit
 
-The `sql/profile-queries.sql` file contains illustrative SQL examples for:
+*Note: The project's API uses an in-memory mock, and its SQL examples are practice queries rather than queries executed against a production database.*
 
-- Retrieving a profile by ID.
-- Searching for a profile by email.
-- Identifying duplicate email addresses.
-- Finding missing profile data.
-- Updating a profile.
+🔗 **[View Account Profile Update QA Project](https://github.com/datoxamxadze14-stack/account-profile-update-qa)**
 
-These queries are educational examples. The project does not currently connect to a SQL database, and the queries are not executed against a real database.
+---
 
-## Continuous Integration (CI)
+## 🎓 Certifications
 
-GitHub Actions automatically runs Playwright tests when changes are pushed to the `main` branch or when a pull request targets `main`.
+### Microsoft
+**Microsoft Junior QA / Software Tester Professional Certificate — Coursera**
 
-The workflow is defined in `.github/workflows/playwright.yml`.
+[View Certificate](https://www.coursera.org/account/accomplishments/professional-cert/0GYJGN0HUU63)
 
-The CI workflow:
+### Google
+**Google Cybersecurity Certificate — Coursera**
 
-1. Checks out the repository.
-2. Sets up Node.js and installs project dependencies.
-3. Installs Playwright browsers and required system dependencies.
-4. Starts the UI and API servers.
-5. Runs the Playwright test suite using a single worker.
-6. Executes tests across Chromium, Firefox, and WebKit.
-7. Uploads the HTML test report as a workflow artifact.
+[Verify Certificate](https://www.coursera.org/account/accomplishments/verify/B66F4JN4JG86)
 
-### CI/CD Pipeline
+### Test Automation University
+**Course Certificate**
 
-[View GitHub Actions Workflow Runs](https://github.com/datoxamxadze14-stack/account-profile-update-qa/actions)
+Course title and verification link to be added.
 
-The GitHub Actions workflow has completed successfully.
+---
 
-## Running the Project Locally
+## 📚 Continuous Learning
 
-### 1. Install Dependencies
+I am continuously improving my knowledge and practical skills in:
 
-```bash
-npm install
-```
+- Manual QA methodologies and test design
+- Playwright and TypeScript automation
+- API testing with Postman
+- SQL and data validation
+- Defect tracking and test management with Jira and Zephyr
+- Git and GitHub workflows
+- CI/CD and automated test execution
+- Cybersecurity fundamentals
+- Software testing best practices
 
-### 2. Start the UI Server
+---
 
-Run this command in the first terminal:
+## 🎯 Career Objective
 
-```bash
-node server.js
-```
+I am seeking an entry-level opportunity in **Manual QA or QA Automation** where I can contribute my dedication, attention to detail, problem-solving mindset, and enthusiasm for technology.
 
-The UI server runs at `http://localhost:3000`.
+I understand that professional growth requires continuous learning, practice, and teamwork. I am ready to learn from experienced colleagues, take on new challenges, improve my technical skills, and contribute to delivering reliable, high-quality software.
 
-### 3. Start the API Server
+Although I am at the beginning of my IT career, I am determined to learn, grow, take responsibility, and demonstrate my potential through hard work and real results.
 
-Run this command in a second terminal:
+---
 
-```bash
-node api-server.js
-```
+## 🤝 Connect With Me
 
-The API server runs at `http://localhost:3001`.
+- **GitHub:** [datoxamxadze14-stack](https://github.com/datoxamxadze14-stack)
 
-### 4. Run All Playwright Tests
+Thank you for visiting my profile!
 
-With both servers running, open a third terminal:
-
-```bash
-npx playwright test --workers=1 --reporter=list
-```
-
-### 5. Generate an HTML Test Report
-
-```bash
-npx playwright test --workers=1 --reporter=html
-```
-
-### 6. Open the HTML Report
-
-```bash
-npx playwright show-report
-```
-
-## Test Results
-
-Latest verified full test run: **30 passed, 0 failed**.
-
-The tests ran across three browser projects:
-
-- Chromium — 10 passed
-- Firefox — 10 passed
-- WebKit — 10 passed
-
-The GitHub Actions workflow also completed successfully.
-
-## Project Scope and Limitations
-
-This is a learning and portfolio project, not a production application.
-
-- The UI demonstrates client-side form validation and a success message.
-- The API validates profile data and stores it in memory.
-- No persistent database is connected.
-- SQL queries are educational examples and are not executed against a real database.
-- The project includes Playwright example tests for basic browser automation practice.
-- The API is a mock service and is not intended for production use.
-
-## Future Improvements
-
-- Connect the API to a real database and add database validation.
-- Document manual test cases.
-- Add sample bug reports.
-- Expand API validation and error-handling coverage.
-- Add more negative and edge-case UI tests.
-- Improve test reporting and failure diagnostics.
-
-## Author
-
-Created as a QA Automation portfolio project to demonstrate practical skills in UI testing, API testing, SQL fundamentals, cross-browser testing, version control, and continuous integration.
+*Learning every day. Testing with purpose. Building quality through practice.*
