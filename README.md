@@ -24,6 +24,7 @@ The project uses Playwright to automate browser-based tests, including:
 - Checking required fields.
 - Generating an HTML test report.
 
+
 ## Running the Tests
 
 Install dependencies:
@@ -55,6 +56,7 @@ Open the HTML report:
 ```bash
 npx playwright show-report
 ```
+
 
 ## Current Test Results
 
